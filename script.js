@@ -45,8 +45,6 @@ Keep your tone warm and welcoming — many parents are new to the league.`
         coachesPrimer:        "shared.coachesPrimer",
         keyContacts:          "shared.keyContacts",
         gymAccess:            "shared.gymAccess",
-        nybaRules:            { description: "NYBA league game rules", url: null, name: "NYBA League Game Rules" },
-        leagueScheduleRosters:{ description: "League schedule and rosters", url: null, name: "League Schedule & Rosters" },
         scrimmageWaiver:      { description: "Scrimmage waiver forms — required for hosting non-JYO teams at practices", url: null, name: "Scrimmage Waiver Form" },
         teammateOfMonth:      { description: "Teammate of the Month nomination process and deadlines", url: null, name: "Teammate of the Month Sheet" },
         codeOfConduct:        "shared.codeOfConduct",
@@ -65,10 +63,10 @@ Keep your tone collegial and practical — coaches are busy volunteers.`
       welcomeMessage: "Hi Manager! 📊 I'm JYO Assist Bot. I can help with practice schedules, game day setup, scoring, team funds, and more.",
       resources: {
         managerHandbook:  "shared.managerHandbook",
-        gameDayGuide:     "shared.gameDayGuide",
+        gameDayGuide:     window.JYO_KB.gameDayGuide,
         jamboreeTracker:  { description: "Jamboree and tournament tracker — sign-ups and logistics", url: "https://docs.google.com/spreadsheets/d/1HKHfQGDzUdVyLYW8mD60iDEA-JMzETH6eL1XBhQgFms/edit?usp=drive_link", name: "Jamboree & Tournament Tracker" },
         jerseyTracker:    { description: "Uniform jersey number tracker", url: null, name: "Jersey Number Tracker" },
-        nybaScoreReport:  { description: "NYBA score report — how to submit game scores after each game", url: null, name: "NYBA Score Report" },
+        nybaScoreReport:  { description: "2026-27 NYBA league scores sheet — scorekeepers submit final scores by the Monday after each game", url: "https://docs.google.com/spreadsheets/d/1JwLXY-T3M9_QeYcvyADCUhji4EqYzlVGmSUnuqJyif0/edit?usp=sharing", name: "2026-27 NYBA League Scores" },
         keyContacts:      "shared.keyContacts",
         gymAccess:        "shared.gymAccess",
         website:          "shared.website"
